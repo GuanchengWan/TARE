@@ -1,21 +1,17 @@
-<p align="center">
-  <a href="https://arxiv.org/abs/2509.24130"><strong>📄 Beyond Magic Words: Sharpness-Aware Prompt Evolving for Robust Large Language Models with TARE</strong></a>
-</p>
+# Beyond Magic Words: Sharpness-Aware Prompt Evolving for Robust Large Language Models with TARE
+*Guancheng Wan, Lucheng Fu, Haoxin Liu, Yiqiao Jin, Hui Yi Leong, Eric Hanchen Jiang, Hejia Geng, Jinhe Bi, Yunpu Ma, Xiangru Tang, B. Aditya Prakash, Yizhou Sun, Wei Wang*
 
-<p align="center">
-  Guancheng Wan · Lucheng Fu · Haoxin Liu · Yiqiao Jin · Hui Yi Leong · Eric Hanchen Jiang · Hejia Geng · Jinhe Bi · Yunpu Ma · Xiangru Tang · B. Aditya Prakash · Yizhou Sun · Wei Wang
-</p>
+[![arXiv](https://img.shields.io/badge/arXiv-2509.24130-B31B1B.svg)](https://arxiv.org/abs/2509.24130)
+[![Paper](https://img.shields.io/badge/PDF-TARE-blue.svg)](TARE.pdf)
+[![Project](https://img.shields.io/badge/Project-Repository-0a65c7.svg)](https://github.com/GuanchengWan/TARE)
+[![Framework](https://img.shields.io/badge/Framework-Overview-ff9f1c.svg)](#framework-overview)
 
-<p align="center">
-  Textual sharpness-aware prompt evolution with derivative-free optimization.
-</p>
-
-<p align="center">
-  <img src="image.png" alt="TARE framework overview" width="80%">
-</p>
+## Framework Overview
+![TARE framework diagram](image.png)
 
 ## Abstract
 The performance of Large Language Models (LLMs) hinges on carefully engineered prompts. However, prevailing prompt optimization methods, ranging from heuristic edits and reinforcement learning to evolutionary search, primarily target point-wise accuracy. They seldom enforce paraphrase invariance or neighborhood stability, and therefore cannot remedy this brittleness in practice. Automated prompt search remains brittle: small, semantically preserving paraphrases often cause large performance swings. We identify this brittleness as the textual sharpness of the prompt landscape. In this work, we provide the first formal treatment of textual sharpness in the discrete, semantic space of prompts, together with an operational robustness criterion over a semantic neighborhood; the design is black-box or API-only, requiring no gradients to update the model's parameters. Then we introduce TARE (Textual Sharpness-Aware Evolving), a derivative-free framework that alternates between an inner, sampling-based adversarial search that stresses a prompt with hard paraphrases and an outer, robust selection that prefers candidates whose neighborhoods remain strong. We further propose ATARE, which learns anisotropic weights to shape the semantic neighborhood and adapts its radius over time to balance exploration and fidelity. Diverse tasks evaluate our methods, whose design for minimizing textual sharpness gap leads to prompts that preserve accuracy under paraphrasing, outperforming accuracy-only prompt search while remaining computationally practical.
+
 
 ## 🚀 Quick Start
 1. Clone the repository and create a fresh Python ≥3.10 environment.
